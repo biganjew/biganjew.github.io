@@ -4,6 +4,7 @@ jeg går **IT2**, og denne siden er skrevet i *Markdown*.
 - mat
 - drikke
 - søvn
+
 se også [GitHub-profilen min](https://github.com/biganjew).
 
 ![tekst](bilde.jpg)
