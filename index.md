@@ -1,5 +1,5 @@
-# Hei, jeg heter ... 
-jeg går **IT2**, og denne siden er skrevet i *Markdown*. 
+# hei, jeg heter big anjew
+jeg går **IT2**, og denne siden er skrevet i *markdown*. 
 ## tre ting jeg liker 
 - mat
 - drikke
